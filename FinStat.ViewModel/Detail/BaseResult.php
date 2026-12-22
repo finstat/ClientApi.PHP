@@ -35,4 +35,5 @@ class BaseResult extends CommonResult
     public $BankAccounts;
     public $TaxReliabilityIndex;
     public $SuspendedAsPersonUntil;
+    public $PeppolId;
 }

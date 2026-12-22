@@ -111,6 +111,9 @@ function echoBase($response, $json = false)
     }
     echo '<b>DIČ: </b>'.                    $response->Dic.'<br />';
     echo '<b>IčDPH: </b>'.                  $response->IcDPH.'<br />';
+    if ($response instanceof BaseResult) {
+        echo '<b>Peppol ID: </b>'.          $response->PeppolId.'<br />';
+    }
     if ($response instanceof BasicResult) {
         echo '<b>Paragraf: </b>'.              $response->Paragraph.'<br />';
     }

@@ -137,6 +137,7 @@ class FinstatApi extends BaseFinstatApi
             }
         }
         $response->TaxReliabilityIndex  = "{$detail->TaxReliabilityIndex}";
+        $response->PeppolId             = (string)$detail->PeppolId;
 
         return $response;
     }
